@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Red+Hat+Display:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+   <link rel="icon" href="/favicon.ico">
+</head>
+<body class="bg-purple-50 font-dmsans">
+<nav class="fixed top-0 left-0 w-full bg-white shadow z-50">
+  <div class=" mx-auto px-6 py-4 flex items-center justify-between">
+    <h1 class="text-2xl font-redhat font-bold text-[#7E22CE]">Bishoy.</h1>
+    <ul class="hidden md:flex space-x-8 font-dmsans text-gray-700">
+      <li><a href="#about" class="hover:text-[#C084FC] transition">About</a></li>
+      <li><a href="#projects" class="hover:text-[#C084FC] transition">Projects</a></li>
+      <li><a href="#services" class="hover:text-[#C084FC] transition">Services</a></li>
+      <li><a href="#contact" class="hover:text-[#C084FC] transition">Contact</a></li>
+    </ul>
+    <button id="menu-btn" class="md:hidden text-3xl text-[#C084FC] focus:outline-none">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+  </div>
+  <div id="menu" class="hidden md:hidden bg-purple-50">
+    <ul class="flex flex-col items-center space-y-4 py-6 font-dmsans text-gray-700">
+      <li><a href="#about" class="hover:text-[#C084FC] transition">About</a></li>
+      <li><a href="#projects" class="hover:text-[#C084FC] transition">Projects</a></li>
+      <li><a href="#services" class="hover:text-[#C084FC] transition">Services</a></li>
+      <li><a href="#contact" class="hover:text-[#C084FC] transition">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+
+<section class="relative h-screen w-full flex items-center justify-center text-white">
+  <video autoplay muted loop playsinline class="absolute top-0 left-0 w-full h-full object-cover">
+    <source src="./portfolioBishoy/Untitled design (9).mp4" type="video/mp4">
+  </video>
+  <div class="absolute top-0 left-0 w-full h-full bg-black bg-opacity-40"></div>
+  <div class="relative text-center px-6">
+    <h1 class="text-5xl md:text-6xl font-redhat font-bold mb-4">Hi-I'm Bishoy</h1>
+    <p class="text-xl md:text-2xl mb-8">a Machine Learning Engineer crafting intelligent digital solutions.</p>
+    <a href="#projects" class="bg-[#C084FC] text-white px-6 py-3 rounded-full hover:bg-[#A855F7] transition">See My Work</a>
+     <a href="#contact" class="inline-block bg-white/10 text-white px-5 py-3 rounded-full border border-white/20 hover:bg-white/20 transition">
+            Let’s talk
+          </a>
+  </div>
+</section>
+
+
+<section id="about" class="py-24 px-6 mx-auto fade-in bg-white ">
+  <h2 class="text-4xl font-redhat font-bold text-center mb-12 text-[#7E22CE]">About Me</h2>
+  <div class="max-w-4xl mx-auto flex flex-col md:flex-row items-center md:items-start gap-1 text-gray-800 text-xl">
+    <p class="flex-1 text-center md:text-left">
+   Hello I'm Bishoy,a Machine Learning Engineer with a passion for turning data into meaningful insights and creating AI-powered applications. I focus on model development, data preprocessing, and deploying intelligent systems that solve real-world problems efficiently.</p>
+    <img src="./portfolioBishoy/ChatGPT_Image_Oct_21__2025__09_43_43_PM-removebg-preview.png" 
+         alt="Picture" 
+         class="w-56 h-56">
+  </div>
+</section>
+
+
+<section id="projects" class="py-24 px-6 mx-auto fade-in bg-purple-50">
+  <h2 class="text-4xl font-redhat font-bold text-center mb-12 text-[#7E22CE]">Projects</h2>
+  <div class="grid md:grid-cols-3 gap-8">
+    <div class="bg-white shadow-lg rounded-lg overflow-hidden border-2 border-transparent hover:border-[#C084FC]">
+      <img src="./portfolioBishoy/148332938-4e66d4ca-2d16-474f-8482-340aef6a48d0.png" alt="Project 1" class="w-full h-48 object-cover">
+      <div class="p-6">
+        <h3 class="text-xl font-redhat font-semibold mb-2 text-[#7E22CE]">House Price Predictor</h3>
+        <p class="text-gray-600">A simple model that predicts house prices using Scikit-learn’s Linear Regression.</p>
+      </div>
+    </div>
+    <div class="bg-white shadow-lg rounded-lg overflow-hidden border-2 border-transparent hover:border-[#C084FC]">
+      <img src="./portfolioBishoy/Tracking_Headline.png" alt="Project 2" class="w-full h-48 object-cover">
+      <div class="p-6">
+        <h3 class="text-xl font-redhat font-semibold mb-2 text-[#7E22CE]">Student Performance Predictor</h3>
+        <p class="text-gray-600">Predicts student grades based on study time, attendance, and sleep.</p>
+      </div>
+    </div>
+    <div class="bg-white shadow-lg rounded-lg overflow-hidden border-2 border-transparent hover:border-[#C084FC]">
+      <img src="./portfolioBishoy/download (5).jpeg" alt="Project 3" class="w-full h-48 object-cover">
+      <div class="p-6">
+        <h3 class="text-xl font-redhat font-semibold mb-2 text-[#7E22CE]">Weather Forecast Predictor</h3>
+        <p class="text-gray-600">Predicts tomorrow’s temperature using past weather data.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="experience" class="py-24 px-6 mx-auto fade-in bg-purple-50">
+  <h2 class="text-4xl font-redhat font-bold text-center mb-12 text-[#7E22CE]">Experience</h2>
+  <ul class="space-y-6 max-w-3xl mx-auto text-gray-700 text-lg">
+    <li><strong>AI & ML diploma</strong> -  (2025-present)</li>
+    <li><strong>Robotics & hardware </strong> - (2024-Present)</li>
+  </ul>
+</section>
+
+
+<section id="services" class="py-24 px-6 mx-auto fade-in bg-purple-50">
+  <h2 class="text-4xl font-redhat font-bold text-center mb-12 text-[#7E22CE]">Services</h2>
+  <div class="grid md:grid-cols-3 gap-8 text-center text-gray-700">
+    <div class="p-6 bg-white rounded-lg shadow hover:shadow-lg transition border-2 border-transparent hover:border-[#C084FC]">
+   <div class="text-[#5A189A] text-5xl mb-4 flex justify-center hover:drop-shadow-[0_0_10px_#5A189A] transition">
+      <i class="fa-brands fa-python"></i>
+     </div>
+      <h3 class="text-xl font-redhat font-semibold mb-2 text-[#7E22CE]">Python Programming</h3>
+      <p>foundation for all machine learning and data analysis tasks.</p>
+    </div>
+    <div class="p-6 bg-white rounded-lg shadow hover:shadow-lg transition border-2 border-transparent hover:border-[#C084FC]">
+    <div class="text-[#5A189A] text-5xl mb-4 flex justify-center hover:drop-shadow-[0_0_10px_#5A189A] transition">
+      <i class="fa-solid fa-chart-line"></i>
+     </div>
+      <h3 class="text-xl font-redhat font-semibold mb-2 text-[#7E22CE]">Data Preprocessing & Visualization</h3>
+      <p>cleaning, exploring, and visualizing data using tools like Pandas and Matplotlib.</p>
+    </div>
+    <div class="p-6 bg-white rounded-lg shadow hover:shadow-lg transition border-2 border-transparent hover:border-[#C084FC]">
+     <div class="text-[#5A189A] text-5xl mb-4 flex justify-center hover:drop-shadow-[0_0_10px_#5A189A] transition">
+     <i class="fa-solid fa-robot"></i>
+    </div>
+<h3 class="text-xl font-redhat font-semibold mb-2 text-[#7E22CE]">Model Building with Scikit-learn</h3>
+      <p>creating and testing simple ML models like Linear Regression and Decision Trees.</p>
+    </div>
+  </div>
+</section>
+
+
+<section id="contact" class="py-24 bg-[#E9D5FF] text-center ">
+  <h2 class="text-4xl font-redhat font-bold mb-12 text-[#7E22CE]">Contact Me</h2>
+  <p class="text-gray-700 text-lg mb-8 font-dmsans">
+    Ready to innovate with machine learning? Let’s connect.
+  </p>
+  <div class="flex justify-center gap-6">
+    <a href="mailto:semaaali76@gmail.com" 
+       class="flex items-center gap-3 bg-[#C084FC] hover:bg-[#A855F7] text-white px-6 py-3 rounded-full shadow-md transition font-dmsans">
+      <i class="fa-solid fa-envelope text-xl"></i>
+      <span>Email Me</span>
+    </a>
+    <a href="https://www.linkedin.com/in/samaa-ali-608904330/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank"
+       class="flex items-center gap-3 bg-[#7E22CE] hover:bg-[#6B21A8] text-white px-6 py-3 rounded-full shadow-md transition font-dmsans">
+      <i class="fa-brands fa-linkedin text-xl"></i>
+      <span>LinkedIn</span>
+    </a>
+  </div>
+</section>
+<footer class="py-6 text-center text-gray-600 bg-white bg-opacity-80 backdrop-blur-md">
+  2025 Bishoy. 
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
